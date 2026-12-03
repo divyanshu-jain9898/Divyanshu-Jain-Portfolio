@@ -13,7 +13,7 @@ Each section is its own animated page. Use **Next / Previous**, the arrow keys, 
 | 03 | Skills | Rotating skill orbit — pick a node to open its panel |
 | 04 | Experience | 3D flip cards |
 | 05 | SP3D AI Assistant | Chat simulation with an approval step + demo video |
-| 06 | AI Assistant · Mobile | Phone mock-up playing the Android demo, animated data flow |
+| 06 | AI Assistant · Mobile | Phone mock-up with an Android app screenshot, animated data flow |
 | 07 | SP3D → Web3D | Opens the real exported plant in a live 3D viewer; simulation filmstrip |
 | 08 | CAD → SP3D | Before/after slider for Plant 3D → SP3D and Revit → SP3D |
 | 09 | Admin & modeling tools | Tool launcher with auto-cycling app window |
