@@ -19,13 +19,14 @@ Each section is its own animated page. Use **Next / Previous**, the arrow keys, 
 | 09 | Admin & modeling tools | Tool launcher with auto-cycling app window |
 | 10 | Bulkload & catalog data | Live pipeline diagram, screenshot galleries |
 | 11 | Symbols & supports | Flange bolt resolver (Class 150 / 300 / 600), clickable support-library board |
-| 12 | Demo theater | 3D cover-flow of every demo video |
-| 13 | Beyond SP3D | Hologram assistant video, AI & software builds |
-| 14 | Motion & avatars | Skeleton motion capture, avatar assistant and a body-controlled game (muted videos); a particle skeleton that switches poses |
-| 15 | IoT & robotics | "Power on" the hardware builds, photo galleries |
-| 16 | Contact | Copy-to-clipboard email, phone, LinkedIn |
+| 12 | Beyond SP3D | Hologram assistant video, AI & software builds |
+| 13 | Motion & avatars | Skeleton motion capture, avatar assistant and a body-controlled game (muted videos); a particle skeleton that switches poses |
+| 14 | IoT & robotics | "Power on" the hardware builds, photo galleries |
+| 15 | Contact | Copy-to-clipboard email, phone, LinkedIn |
 
 SP3D work comes first; non-SP3D projects are at the end.
+
+**Hidden for now:** the *Demo theater* chapter, a 3D cover-flow of every demo video. Each of those videos can still be opened from its own chapter. To show the theater again, delete the word `hidden` from `<section class="page p-theater" id="theater" hidden …>` in `index.html`. The chapter menu, numbering, progress bar and chapter count update by themselves.
 
 ## Controls
 
@@ -59,7 +60,7 @@ Everything it needs lives in this folder: Three.js and GSAP are vendored in `ven
 
 ```
 showcase/
-├── index.html          16 chapter sections, chrome, overlays
+├── index.html          chapter sections (the demo theater is hidden for now), chrome, overlays
 ├── css/app.css         design tokens, layouts, responsive rules
 ├── js/data.js          content (skills, tools, videos, galleries…)
 ├── js/app.js           navigation, transitions, autoplay, interactions

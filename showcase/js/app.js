@@ -46,7 +46,8 @@
   })();
 
   /* ---------- pages + chrome ---------- */
-  const pages = $$("#deck > .page");
+  // A chapter marked `hidden` in index.html stays out of the tour, the menu and the numbering.
+  const pages = $$("#deck > .page:not([hidden])");
   const N = pages.length;
   const ids = pages.map((p) => p.id);
   const pageIndex = (id) => ids.indexOf(id);
@@ -1512,6 +1513,7 @@
      ===================================================================== */
   function boot() {
     renderChrome();
+    $$("[data-chapter-count]").forEach((el) => { el.textContent = String(N); });
     renderSkills();
     renderFilm();
     renderTools();
