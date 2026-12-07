@@ -75,3 +75,4 @@ showcase/
 - Respects `prefers-reduced-motion`: transitions get shorter, and the looping effects and auto-playing previews are turned off.
 - If WebGL isn't available, the particle background is skipped and everything else works.
 - Smart 3D is a trademark of Hexagon. Revit and AutoCAD Plant 3D are trademarks of Autodesk.
+- The page loads `css/app.css`, `js/data.js`, `js/app.js` and `js/scene.js` with a `?v=` tag in `index.html`. Change that tag whenever one of those files changes, so visitors get the new version straight away instead of a cached copy.
