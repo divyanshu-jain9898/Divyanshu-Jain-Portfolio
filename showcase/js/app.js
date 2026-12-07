@@ -713,11 +713,14 @@
       .to(o, { v: 90, duration: 1.8, ease: "power2.inOut", onUpdate: upd })
       .to(o, { v: 50, duration: 1.2, ease: "power2.inOut", onUpdate: upd });
   }
+  // Set to true to show the "Watch Plant 3D / Revit → SP3D" video buttons again.
+  const SHOW_CONV_VIDEO = false;
   function convHTML(c) {
     return `<p>${esc(c.summary)}</p>
       <ul class="checks">${c.features.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
-      <ul class="chips">${c.stack.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
-      <button class="btn btn-ghost magnetic" data-video="${esc(c.video)}">${icon("i-play")}Watch ${esc(c.source)} → SP3D · ${esc(c.dur)}</button>`;
+      <ul class="chips">${c.stack.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` +
+      (SHOW_CONV_VIDEO && c.video ? `
+      <button class="btn btn-ghost magnetic" data-video="${esc(c.video)}">${icon("i-play")}Watch ${esc(c.source)} → SP3D · ${esc(c.dur)}</button>` : "");
   }
   function setConv(kind, user) {
     const c = (D.conv || {})[kind];
